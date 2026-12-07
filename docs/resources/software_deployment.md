@@ -36,5 +36,3 @@ resource "ixcloud_software_deployment" "netfx" {
 
 - `software` (List of String) List of software packages ids to be deployed on the Virtual Machine
 - `virtualmachine_name` (String) Name of the virtual machine where the software should be deployed
-
-

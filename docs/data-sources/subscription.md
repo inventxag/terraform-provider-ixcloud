@@ -28,5 +28,3 @@ Datasource to get information about the current subscription
 
 - `id` (String) Subscription identifier as guid
 - `permissions` (List of String)
-
-

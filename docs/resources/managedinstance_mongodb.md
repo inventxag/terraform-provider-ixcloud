@@ -42,7 +42,7 @@ resource "ixcloud_managedinstance_mongodb" "mydb1" {
 - `name` (String) Name of the Managed Instance. Changing this forces a new resource to be created.
 - `network` (String)
 - `owner` (String)
-- `pw` (String, Sensitive)
+- `pw` (String, Sensitive) The password must be at least 14 characters long and contain at least one upper case letter (A-Z), one lower case letter (a-z), one digit (0-9), and one special character (!#@^&*£). No other characters are allowed!
 - `sla` (String) The Service Level Agreement (SLA) to be enforced when provisioning this resource. Changing this forces a new resource to be created.
 - `user` (String) Username for the Managed Instance. Changing this forces a new resource to be created.
 
@@ -69,5 +69,3 @@ Optional:
 
 - `key` (String)
 - `value` (String)
-
-

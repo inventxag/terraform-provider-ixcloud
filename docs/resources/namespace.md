@@ -54,5 +54,3 @@ resource "ixcloud_namespace" "namespace" {
 - `resource_group` (String)
 - `storage_quota_gb` (Number)
 - `tags` (Set of String)
-
-

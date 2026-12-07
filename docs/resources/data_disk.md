@@ -34,5 +34,3 @@ resource "ixcloud_data_disk" "data1" {
 ### Optional
 
 - `bus` (Number) The bus number of the data disk. Changing this forces a new resource to be created.
-
-

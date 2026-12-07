@@ -3,7 +3,7 @@
 page_title: "ixcloud_container_registry Resource - terraform-provider-ixcloud"
 subcategory: ""
 description: |-
-  This resource represents a container registry. After creation you can create robot accounts with the resource ixcloudrobotaccount.
+  This resource represents a container registry. After creation you can create robot accounts with the resource ixcloud_robot_account.
 ---
 
 # ixcloud_container_registry (Resource)
@@ -55,5 +55,3 @@ Optional:
 
 - `key` (String)
 - `value` (String)
-
-

@@ -85,7 +85,7 @@ resource "ixcloud_virtualmachine" "vm" {
 ### Optional
 
 - `addons` (Attributes) (see [below for nested schema](#nestedatt--addons))
-- `admin_pw` (String, Sensitive)
+- `admin_pw` (String, Sensitive) The password must be at least 14 characters long and contain at least one upper case letter (A-Z), one lower case letter (a-z), one digit (0-9), and one special character (!#@^&*£). No other characters are allowed!
 - `availability_set` (String)
 - `backup_days` (Number)
 - `cost_center` (String)

@@ -34,5 +34,3 @@ resource "ixcloud_dvd_drive" "dvd" {
 - `bus` (Number) The bus number of the dvd drive. Changing this forces a new resource to be created.
 - `iso_image_id` (String) The UUID of the ISO image to mount in the dvd drive. Can be obtained from the ixcloud API.
 - `name` (String)
-
-

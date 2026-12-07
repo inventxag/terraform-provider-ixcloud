@@ -22,5 +22,3 @@ User data source
 - `last_name` (String)
 - `mobile_number` (String)
 - `phone_number` (String)
-
-
